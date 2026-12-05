@@ -28,7 +28,7 @@ export const HeroSection = () => {
   const reduce = useReducedMotion();
 
   return (
-    <section className="relative overflow-hidden bg-[#F8FAFC] pt-28 lg:pt-36 pb-16 lg:pb-24">
+    <section className="relative overflow-hidden bg-[#F8FAFC] pt-28 lg:pt-32 pb-16 lg:pb-24">
 
 
         {/** Dotted background*/}
@@ -38,14 +38,14 @@ export const HeroSection = () => {
             style={{
             backgroundImage: "radial-gradient(#CBD5E1 1px, transparent 1px)",
             backgroundSize: "28px 28px",
-            opacity: 0.45,
+            opacity: 0.5,
             maskImage: "linear-gradient(to bottom, black 55%, transparent 95%)",
             WebkitMaskImage: "linear-gradient(to bottom, black 55%, transparent 95%)",
             }}
         />
 
             {/** Landing page heading and Preview animation */}
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-14 lg:gap-10 items-center">
+        <div className="relative max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-20 lg:gap-60 items-center">
 
             {/**Landing Text */}
             <motion.div
@@ -72,7 +72,7 @@ export const HeroSection = () => {
                 <br />
                 Your{" "}
                 <FlipWords
-                words={["Booking.", "Schedule.", "Moment.", "Seat."]}
+                words={["Booking.", "Schedule.", "Moment.", "Choice."]}
                 className="text-[#2563EB]"
                 />
             </motion.h1>
@@ -93,7 +93,7 @@ export const HeroSection = () => {
                 type="button"
                 data-testid="hero-cta-primary"
                 onClick={() => navigate(isAuthed() ? "/dashboard" : "/login")}
-                className="inline-flex items-center justify-center gap-2 text-base font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] transition-all duration-200 hover:-translate-y-0.5 px-6 py-3.5 rounded-lg shadow-[0_8px_24px_-8px_rgba(37,99,235,0.5)]"
+                className="inline-flex items-center justify-center gap-2 text-base font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] transition-all duration-200 hover:-translate-y-0.5 px-6 py-3.5 rounded-lg shadow-[0_8px_24px_-8px_rgba(37,99,235,0.5)] cursor-pointer"
                 >
                 Book Your Seat
                 <ArrowRight className="w-4 h-4" strokeWidth={2.5} />
@@ -102,7 +102,7 @@ export const HeroSection = () => {
                 <a
                 href="#how-it-works"
                 data-testid="hero-cta-secondary"
-                className="inline-flex items-center justify-center gap-2 text-base font-semibold text-[#101828] bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all duration-200 px-6 py-3.5 rounded-lg"
+                className="inline-flex items-center justify-center gap-2 text-base font-semibold text-[#101828] bg-white border border-slate-200 hover:border-slate-400 hover:bg-slate-100 transition-all duration-200 px-6 py-3.5 rounded-lg"
                 >
                 See How It Works
                 </a>
