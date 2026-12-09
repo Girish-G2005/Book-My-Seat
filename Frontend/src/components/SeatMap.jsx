@@ -184,17 +184,6 @@ export const SeatMap = () => {
                 : "Choose your available seat"}
           </p>
 
-          <div className="flex items-center gap-4 shrink-0">
-            <div className="flex items-center gap-1.5">
-              <span className="w-3 h-3 rounded-sm bg-[#93C5FD]" />
-              <span className="text-xs text-[#64748B]">Available</span>
-            </div>
-
-            <div className="flex items-center gap-1.5">
-              <span className="w-3 h-3 rounded-sm bg-slate-300" />
-              <span className="text-xs text-[#64748B]">Booked</span>
-            </div>
-          </div>
         </div>
       </div>
 
