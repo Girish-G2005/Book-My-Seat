@@ -56,7 +56,7 @@ export const HeroSection = () => {
             >
             <motion.p
                 variants={item}
-                className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-normal text-[#2563EB] bg-[#EFF6FF] border border-[#BFDBFE] rounded-full px-3 py-1.5"
+                className="inline-flex cursor-default items-center gap-2 text-xs font-semibold uppercase tracking-normal text-[#2563EB] bg-[#EFF6FF] border border-[#BFDBFE] rounded-full px-3 py-1.5"
             >
                 <Armchair className="w-3.5 h-3.5" />
                 Smart seat booking

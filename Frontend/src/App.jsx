@@ -1,15 +1,13 @@
 import React from "react";
-import { Navbar } from "./components/navbar";
-import { HeroSection } from "./components/HeroSection";
+import LandingPage from "./pages/LandingPage";
 
 function App() {
 
   return (
     <div>
-      <Navbar />
-      <HeroSection />
+      <LandingPage />
     </div>
   )
 }
 
-export default App
+export default App;

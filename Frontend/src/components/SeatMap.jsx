@@ -118,7 +118,7 @@ export const SeatMap = () => {
   }, [reduce]);
 
   return (
-    <div className="relative w-full max-w-lg mx-auto">
+    <div className="relative cursor-default w-full max-w-lg mx-auto">
 
       <div className="rounded-2xl border border-slate-200 bg-white
         shadow-[0_24px_60px_-24px_rgba(16,24,40,0.25)] p-6 sm:p-8">
@@ -134,7 +134,7 @@ export const SeatMap = () => {
             </p>
           </div>
 
-          <span className="inline-flex items-center gap-1.5 text-xs
+          <span className="inline-flex cursor-default items-center gap-1.5 text-xs
             font-semibold text-[#059669] bg-[#ECFDF5] px-3 py-1.5 rounded-full">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             Live Demo
