@@ -1,16 +1,24 @@
 
 const TOKEN_KEY = "token";
+const REFRESH_KEY = "refresh";
 
-// Get the JWT token from localStorage
+// Get access token
 export const getToken = () => localStorage.getItem(TOKEN_KEY);
 
-// Store the JWT token
-export const setToken = (token) =>
-  localStorage.setItem(TOKEN_KEY, token);
+// Get refresh token
+export const getRefreshToken = () => localStorage.getItem(REFRESH_KEY);
 
-// Remove the JWT token (logout)
-export const clearToken = () =>
+// Store both tokens
+export const setTokens = (access, refresh) => {
+  localStorage.setItem(TOKEN_KEY, access);
+  localStorage.setItem(REFRESH_KEY, refresh);
+};
+
+// Remove both tokens
+export const clearToken = () => {
   localStorage.removeItem(TOKEN_KEY);
+  localStorage.removeItem(REFRESH_KEY);
+};
 
-// Check whether the user is authenticated
+// Check authentication
 export const isAuthed = () => Boolean(getToken());
