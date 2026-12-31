@@ -12,8 +12,8 @@ export const loginUser = async (credentials) => {
   return response.data;
 };
 
-// Refresh token API
+// Request a new access token
 export const refreshAccessToken = async (refresh) => {
-  const response = await api.post("/refresh/", { refresh });
+  const response = await refreshClient.post("/refresh/", { refresh });
   return response.data;
 };

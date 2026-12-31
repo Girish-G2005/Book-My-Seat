@@ -14,6 +14,10 @@ export const setTokens = (access, refresh) => {
   localStorage.setItem(REFRESH_KEY, refresh);
 };
 
+export const setAccessToken = (access) => {
+  localStorage.setItem(TOKEN_KEY, access);
+}
+
 // Remove both tokens
 export const clearToken = () => {
   localStorage.removeItem(TOKEN_KEY);
